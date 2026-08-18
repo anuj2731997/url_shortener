@@ -58,14 +58,13 @@ cd url_shortener
 uv sync
 ```
 
-<details>
+
 
 ```bash
 uv venv && source .venv/bin/activate
 uv add "fastapi[standard]" uvicorn pydantic
 ```
 
-</details>
 
 ### Run
 
